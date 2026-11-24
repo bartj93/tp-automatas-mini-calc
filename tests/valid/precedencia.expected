@@ -1,0 +1,10 @@
+=== INICIO DE ANÁLISIS LÉXICO ===
+<KW_PRINT, "print", 1, 1>
+<NUM, "2", 1, 7>
+<OP_ADD, "+", 1, 9>
+<NUM, "3", 1, 11>
+<OP_MUL, "*", 1, 13>
+<NUM, "4", 1, 15>
+<PUNCT_SEMI, ";", 1, 16>
+=== INICIO DE ANÁLISIS SINTÁCTICO ===
+El análisis sintáctico finalizó exitosamente sin errores.

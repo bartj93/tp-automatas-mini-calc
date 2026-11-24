@@ -1,0 +1,10 @@
+=== INICIO DE ANÁLISIS LÉXICO ===
+<ID, "x", 1, 2>
+<OP_ASSIGN, "=", 1, 4>
+<NUM, "7", 1, 6>
+<PUNCT_SEMI, ";", 1, 8>
+<KW_PRINT, "print", 3, 3>
+<ID, "x", 3, 9>
+<PUNCT_SEMI, ";", 3, 10>
+=== INICIO DE ANÁLISIS SINTÁCTICO ===
+El análisis sintáctico finalizó exitosamente sin errores.
