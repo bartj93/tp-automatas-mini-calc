@@ -1,0 +1,8 @@
+=== INICIO DE ANÁLISIS LÉXICO ===
+<ID, "x", 1, 1>
+<OP_ASSIGN, "=", 1, 3>
+<NUM, "1", 1, 5>
+<PUNCT_SEMI, ";", 1, 6>
+<PUNCT_RPAREN, ")", 2, 1>
+=== INICIO DE ANÁLISIS SINTÁCTICO ===
+Error [Línea 2, Columna 1]: Se esperaba una sentencia (identificador o 'print') o fin de archivo (EOF), pero se encontró ')' (PUNCT_RPAREN).

@@ -1,0 +1,5 @@
+=== INICIO DE ANÁLISIS LÉXICO ===
+<KW_PRINT, "print", 1, 1>
+<PUNCT_SEMI, ";", 1, 7>
+=== INICIO DE ANÁLISIS SINTÁCTICO ===
+Error [Línea 1, Columna 7]: Se esperaba una expresión ('(', identificador o número), pero se encontró ';' (PUNCT_SEMI).

@@ -1,0 +1,6 @@
+=== INICIO DE ANÁLISIS LÉXICO ===
+<ID, "x", 1, 1>
+<OP_ASSIGN, "=", 1, 3>
+<NUM, "5", 1, 5>
+=== INICIO DE ANÁLISIS SINTÁCTICO ===
+Error [Línea 1, Columna 6]: Se esperaba ';' (PUNCT_SEMI), pero se encontró fin de archivo (EOF).

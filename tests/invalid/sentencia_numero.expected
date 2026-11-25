@@ -1,0 +1,5 @@
+=== INICIO DE ANÁLISIS LÉXICO ===
+<NUM, "5", 1, 1>
+<PUNCT_SEMI, ";", 1, 2>
+=== INICIO DE ANÁLISIS SINTÁCTICO ===
+Error [Línea 1, Columna 1]: Se esperaba una sentencia (identificador o 'print') o fin de archivo (EOF), pero se encontró '5' (NUM).

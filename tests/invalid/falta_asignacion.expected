@@ -1,0 +1,6 @@
+=== INICIO DE ANÁLISIS LÉXICO ===
+<ID, "x", 1, 1>
+<NUM, "5", 1, 3>
+<PUNCT_SEMI, ";", 1, 4>
+=== INICIO DE ANÁLISIS SINTÁCTICO ===
+Error [Línea 1, Columna 3]: Se esperaba '=' (OP_ASSIGN), pero se encontró '5' (NUM).
