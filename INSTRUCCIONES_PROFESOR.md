@@ -3,7 +3,8 @@
 Guía para descargar y probar **Mini-Calc**, el analizador léxico y sintáctico del Trabajo Práctico Final de Teoría de Autómatas. Lleva unos 5 minutos.
 
 - **Repositorio:** [github.com/bartj93/tp-automatas-mini-calc](https://github.com/bartj93/tp-automatas-mini-calc)
-- **Informe técnico:** los archivos `TP_Automatas_<Apellido>_<Nombre>.pdf` de la raíz del repositorio (una copia idéntica por integrante)
+- **Informe técnico:** `TP_Automatas_<Apellido>_<Nombre>.pdf`, entregado por cada integrante en la plataforma de la universidad
+- **Video de demostración:** [`Video_Mini_Calc.mp4`](Video_Mini_Calc.mp4)
 - **Documentación completa del proyecto:** [`README.md`](README.md)
 
 ---
