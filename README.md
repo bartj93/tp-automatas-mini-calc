@@ -9,7 +9,7 @@ Trabajo Práctico Final de Teoría de Autómatas (Ingeniería en Informática).
 
 El programa **no evalúa** las expresiones ni genera código: solo analiza y reporta. Está escrito desde cero, sin librerías de terceros ni generadores de lexers o parsers.
 
-Las especificaciones completas (alfabeto, expresiones regulares, AFD, GLC, formatos de salida) están en el informe técnico, en la raíz del repositorio: hay una copia idéntica por integrante (`TP_Automatas_Apellido_Nombre.pdf`), por ejemplo [`TP_Automatas_Rodas_Victor.pdf`](TP_Automatas_Rodas_Victor.pdf).
+Las especificaciones completas (alfabeto, expresiones regulares, AFD, GLC, formatos de salida) están en el informe técnico (`TP_Automatas_Apellido_Nombre.pdf`), que cada integrante entrega por la plataforma de la universidad.
 
 > **Profesor:** la guía paso a paso para descargar y probar la aplicación está en [`INSTRUCCIONES_PROFESOR.md`](INSTRUCCIONES_PROFESOR.md).
 
@@ -205,7 +205,7 @@ El nombre sigue el patrón `test_<carpeta>_<nombre_del_archivo>`, por ejemplo `t
 ├── .gitignore                # Excluye __pycache__/ y *.pyc
 ├── README.md                 # Este archivo
 ├── INSTRUCCIONES_PROFESOR.md # Guía paso a paso para descargar y probar la aplicación
-├── TP_Automatas_<Apellido>_<Nombre>.pdf  # Informe técnico: 6 copias idénticas, una por integrante
+├── Video_Mini_Calc.mp4       # Video de demostración del programa
 ├── docs/
 │   └── informe/
 │       ├── generar_informe.py  # Regenera el informe: python docs/informe/generar_informe.py
@@ -234,7 +234,7 @@ El nombre sigue el patrón `test_<carpeta>_<nombre_del_archivo>`, por ejemplo `t
 
 ## Diseño
 
-El detalle formal (AFD, matriz de transición, transformación de la GLC, FIRST/FOLLOW y árboles de derivación) está en el informe técnico (`TP_Automatas_<Apellido>_<Nombre>.pdf`, en la raíz). Aquí solo se resume cómo se refleja en el código.
+El detalle formal (AFD, matriz de transición, transformación de la GLC, FIRST/FOLLOW y árboles de derivación) está en el informe técnico (`TP_Automatas_<Apellido>_<Nombre>.pdf`, entregado por la plataforma de la universidad). Aquí solo se resume cómo se refleja en el código.
 
 **Analizador léxico (`src/lexer.py`).** Es un AFD explícito:
 
@@ -280,7 +280,7 @@ Total del TP: 20 puntos.
 
 ## División del trabajo
 
-Cada integrante realiza **dos commits** con el código (la cátedra exige más de uno por integrante) y, al final, un tercero con su copia del informe técnico (`TP_Automatas_<Apellido>_<Nombre>.pdf`):
+Cada integrante realiza **dos commits** con su parte del proyecto (la cátedra exige más de uno por integrante):
 
 | Integrante | Commit 1 | Commit 2 |
 |---|---|---|
